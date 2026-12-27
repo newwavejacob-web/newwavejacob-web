@@ -12,7 +12,7 @@ Raft consensus from the ground up: leader election, log replication, and a write
 Go/Gin + SQLite backend, React frontend, and OpenAI embeddings for semantic search. Deployed on DigitalOcean behind Cloudflare and hardened with session cookies, rate limiting, and HMAC-signed requests. ([source](https://github.com/newwavejacob-web/What-2-Watch))
 
 ### [SealBound](https://seal-bound.com) 
-2D Narrative-driven RPG that weaves the dungeon exploration of Pokémon Mystery Dungeon with the relationship-driven heart of Stardew Valley. 
+2D Narrative-driven RPG that weaves the dungeon exploration of Pokémon Mystery Dungeon with the relationship heart of Stardew Valley. 
 
 ---
 ## Tech Stack
