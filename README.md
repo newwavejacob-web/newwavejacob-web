@@ -2,8 +2,8 @@
 
 ## Projects
 
-### [Anomaly Detection in Pediatric Chest X-Rays] (https://github.com/newwavejacob-web/Anomaly-Detection-Chest-XRays) 
-Paper is posted on my [portfolio site] (https://jacob.tranqy.org/), extensions and more research coming soon.
+### [Anomaly Detection in Pediatric Chest X-Rays](https://github.com/newwavejacob-web/Anomaly-Detection-Chest-XRays) 
+Paper is posted on my [portfolio site](https://jacob.tranqy.org/), extensions and more research coming soon.
 
 ### [HealthDB](https://github.com/newwavejacob-web/HealthDB) — Distributed key-value store in Rust
 Raft consensus from the ground up: leader election, log replication, and a write-ahead log with CRC32 integrity checks, all over TLS. A hands-on study of how consistency and durability actually get built rather than assumed.
@@ -11,8 +11,8 @@ Raft consensus from the ground up: leader election, log replication, and a write
 ### [What 2 Watch](https://what2watch.win) — Semantic movie recommendation engine
 Go/Gin + SQLite backend, React frontend, and OpenAI embeddings for semantic search. Deployed on DigitalOcean behind Cloudflare and hardened with session cookies, rate limiting, and HMAC-signed requests. ([source](https://github.com/newwavejacob-web/What-2-Watch))
 
-### [SealBound] (https://seal-bound.com) 
-2D, narrative-driven, turn-based RPG that weaves the dungeon exploration of Pokémon Mystery Dungeon with the relationship-driven heart of Stardew Valley. 
+### [SealBound](https://seal-bound.com) 
+2D Narrative-driven RPG that weaves the dungeon exploration of Pokémon Mystery Dungeon with the relationship-driven heart of Stardew Valley. 
 
 ---
 ## Tech Stack
